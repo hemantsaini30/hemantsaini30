@@ -30,7 +30,7 @@ I'm an AI engineer. I build web apps with React, Next.js and Node.js, and lately
       <a href="https://github.com/hemantsaini30/job-pilot"><img src="assets/job-pilot.png" alt="JobPilot home page" width="100%"></a>
       <h3>JobPilot</h3>
       <p>Finds jobs, scores them against your skills and researches the company before you apply.</p>
-      <p><a href="https://github.com/hemantsaini30/job-pilot">Code</a></p>
+      <p><a href="https://job-pilot-woad-pi.vercel.app"><b>Live</b></a> · <a href="https://github.com/hemantsaini30/job-pilot">Code</a></p>
     </td>
   </tr>
   <tr>
@@ -58,7 +58,7 @@ I'm an AI engineer. I build web apps with React, Next.js and Node.js, and lately
       <a href="https://hemant-portfolio-two.vercel.app"><img src="assets/portfolio.png" alt="My portfolio's landing page" width="100%"></a>
       <h3>AI Portfolio</h3>
       <p>A portfolio you can talk to, with answers from Gemini grounded in my own content.</p>
-      <p><a href="https://hemant-portfolio-two.vercel.app"><b>Live</b></a></p>
+      <p><a href="https://hemant-portfolio-two.vercel.app"><b>Live</b></a> · <a href="https://github.com/hemantsaini30/hemant-portfolio">Code</a></p>
     </td>
   </tr>
 </table>
